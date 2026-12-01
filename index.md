@@ -1,16 +1,15 @@
 ---
-title: YOUR NAME
+title: Semih Omca
 ---
 
-# Hi, I'm YOUR NAME 👋
+# Hi, I'm Semih Omca 👋
 
 Computer Engineering student at **Bahçeşehir University**.
 This page collects the data structures and algorithms I implemented in **C++** in *CMP2003 – Data Structures & Algorithms* (2026–2027).
 
 **Skills:** C++ · Data Structures · Algorithms · Big-O Analysis · Git & GitHub
 
-📫 [GitHub](https://github.com/YOUR-USERNAME) · [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN) · your.email@example.com
-
+📫 [GitHub](https://github.com/Semihomca) · https://www.linkedin.com/in/semih-omca-171646416/ ·semih.omca@bahcesehir.edu.tr
 ---
 
 ## 🧱 CMP2003 Labs
